@@ -29,6 +29,7 @@ const ACHIEVEMENTS = [
     event: 'Kontes Robot ABU Indonesia (KRAI)',
     org: 'Belmawa, Kemendikbudristek',
     badge: 'gold',
+    images: ['/images/portfolio/achievement-juara-2-nasional.jpg'],
   },
   {
     year: '2026',
@@ -36,6 +37,7 @@ const ACHIEVEMENTS = [
     event: 'Kontes Robot ABU Indonesia (KRAI) Tingkat Nasional',
     org: '',
     badge: 'cyan',
+    images: ['/images/portfolio/achievement-best-strategy.jpg'],
   },
   {
     year: '2024 & 2025',
@@ -43,6 +45,7 @@ const ACHIEVEMENTS = [
     event: 'Kontes Robot ABU Indonesia (KRAI) Tingkat Nasional',
     org: '',
     badge: 'cyan',
+    images: ['/images/portfolio/achievement-best-design.jpg'],
   },
   {
     year: '2024',
@@ -50,6 +53,7 @@ const ACHIEVEMENTS = [
     event: 'ABU Robocon',
     org: 'Asia-Pacific Broadcasting Union, Vietnam',
     badge: 'gold',
+    images: ['/images/portfolio/achievement-abu-robocon-1.jpeg', '/images/portfolio/achievement-abu-robocon-2.jpeg'],
   },
   {
     year: '2024',
@@ -57,6 +61,7 @@ const ACHIEVEMENTS = [
     event: 'Kontes Robot ABU Indonesia (KRAI)',
     org: 'Belmawa, Kemendikbudristek',
     badge: 'gold',
+    images: ['/images/portfolio/achievement-juara-1-nasional.jpg'],
   },
   {
     year: '2024',
@@ -64,6 +69,7 @@ const ACHIEVEMENTS = [
     event: 'Kontes Robot ABU Indonesia (KRAI)',
     org: 'Belmawa, Kemendikbudristek',
     badge: 'gold',
+    images: ['/images/portfolio/achievement-juara-1-wilayah.jpg'],
   },
 ]
 
@@ -824,6 +830,8 @@ function Projects() {
 // ─── Achievements ─────────────────────────────────────────────────────────────
 
 function Achievements() {
+  const [lightboxImage, setLightboxImage] = useState<{ src: string; alt: string } | null>(null)
+
   return (
     <Section id="achievements" title="Achievements" subtitle="Penghargaan tingkat nasional dan internasional dalam kompetisi robotika.">
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 20 }}>
@@ -846,6 +854,34 @@ function Achievements() {
               <div style={{ position: 'absolute', top: -20, right: -20, width: 80, height: 80, background: 'radial-gradient(circle, rgba(251,191,36,0.12) 0%, transparent 70%)' }} />
             )}
 
+            {a.images.length > 0 && (
+              <div className="achievement-gallery">
+                <button
+                  type="button"
+                  className="achievement-image-button"
+                  onClick={() => setLightboxImage({ src: a.images[0], alt: a.title })}
+                  aria-label={`Buka foto ${a.title}`}
+                >
+                  <img src={a.images[0]} alt={a.title} />
+                </button>
+                {a.images.length > 1 && (
+                  <div className="achievement-thumbnails">
+                    {a.images.slice(1).map((src, imageIndex) => (
+                      <button
+                        key={src}
+                        type="button"
+                        className="achievement-thumbnail"
+                        onClick={() => setLightboxImage({ src, alt: `${a.title}, dokumentasi ${imageIndex + 2}` })}
+                        aria-label={`Buka dokumentasi ${imageIndex + 2} untuk ${a.title}`}
+                      >
+                        <img src={src} alt="" />
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
+
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 12 }}>
               <span style={{ fontSize: '1.4rem' }}>{a.badge === 'gold' ? '🏆' : '🎯'}</span>
               <span style={{
@@ -865,6 +901,12 @@ function Achievements() {
           </div>
         ))}
       </div>
+      {lightboxImage && (
+        <div className="lightbox" role="dialog" aria-modal="true" aria-label={lightboxImage.alt} onClick={() => setLightboxImage(null)}>
+          <button type="button" className="lightbox-close" onClick={() => setLightboxImage(null)} aria-label="Tutup gambar">×</button>
+          <img src={lightboxImage.src} alt={lightboxImage.alt} onClick={e => e.stopPropagation()} />
+        </div>
+      )}
     </Section>
   )
 }
