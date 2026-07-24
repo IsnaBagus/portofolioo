@@ -1,0 +1,1 @@
+- [Imported Figma metadata](imported-figma-metadata.md) — archives may omit environment-owned site metadata referenced by Vite.
