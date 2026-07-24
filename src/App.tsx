@@ -74,6 +74,7 @@ const PROJECTS = [
     year: '2026',
     tags: ['STM32', 'Embedded C', 'Electronics'],
     desc: 'Perancangan dan pengembangan sistem elektronik lengkap untuk robot kompetisi KRAI 2026.',
+    images: ['/images/portfolio/krai-2026.jpg'],
   },
   {
     title: 'Robot Arm 5 DoF Berbasis Computer Vision & ROS2',
@@ -81,6 +82,7 @@ const PROJECTS = [
     year: '2026',
     tags: ['ROS2', 'Computer Vision', 'Python', 'Servo'],
     desc: 'Robot arm 5 derajat kebebasan yang dikendalikan berbasis persepsi visual menggunakan ROS2.',
+    images: ['/images/portfolio/robot-arm-1.jpg', '/images/portfolio/robot-arm-2.jpg'],
   },
   {
     title: 'Tempat Sampah Pintar Berbasis Computer Vision',
@@ -88,6 +90,7 @@ const PROJECTS = [
     year: '2026',
     tags: ['Computer Vision', 'ESP32', 'Python'],
     desc: 'Sistem klasifikasi sampah otomatis menggunakan algoritma computer vision pada edge device.',
+    images: ['/images/portfolio/trash-smart.png'],
   },
   {
     title: 'Object Counting Berbasis YOLOv11',
@@ -95,6 +98,7 @@ const PROJECTS = [
     year: '2025',
     tags: ['YOLOv11', 'Python', 'Deep Learning'],
     desc: 'Sistem penghitungan objek berdasarkan ID unik menggunakan model deteksi YOLOv11.',
+    images: ['/images/portfolio/object-counting.png'],
   },
   {
     title: 'Robot Pembajak Sawah Autonomous',
@@ -102,6 +106,7 @@ const PROJECTS = [
     year: '2025',
     tags: ['Path Planning', 'Arduino', 'Sensor'],
     desc: 'Robot pertanian otonom dengan algoritma path planning untuk navigasi lahan sawah.',
+    images: ['/images/portfolio/path-plan-1.jpg', '/images/portfolio/path-plan-2.jpg'],
   },
   {
     title: 'Modul Slave Swerve Drive STM32F407VGT6',
@@ -109,6 +114,7 @@ const PROJECTS = [
     year: '2025',
     tags: ['STM32F407', 'CAN Bus', 'Motor Control'],
     desc: 'Modul kontrol roda swerve drive untuk robot shooter KRAI berbasis mikrokontroler STM32.',
+    images: ['/images/portfolio/swerve-1.png', '/images/portfolio/swerve-2.png'],
   },
   {
     title: 'Reverse Engineering Seismic Streamer',
@@ -116,6 +122,7 @@ const PROJECTS = [
     year: '2025',
     tags: ['STM32F407', 'Amplifier', 'Signal Processing'],
     desc: 'Analisis dan rekayasa balik perangkat seismic streamer, modul amplifier, dan board STM32.',
+    images: ['/images/portfolio/seismic-1.png', '/images/portfolio/seismic-2.png'],
   },
   {
     title: 'Trainer ADC Berbasis IoT (ESP32)',
@@ -123,6 +130,7 @@ const PROJECTS = [
     year: '2025',
     tags: ['ESP32', 'IoT', 'ADC', 'Web'],
     desc: 'Modul trainer konversi ADC dengan monitoring data real-time berbasis platform IoT.',
+    images: ['/images/portfolio/train-adc-1.jpg', '/images/portfolio/train-adc-2.jpg', '/images/portfolio/train-adc-3.png'],
   },
   {
     title: 'Kipas Otomatis — Kalman Filter & Fuzzy Logic',
@@ -130,6 +138,7 @@ const PROJECTS = [
     year: '2025',
     tags: ['Kalman Filter', 'Fuzzy Logic', 'Arduino'],
     desc: 'Purwarupa sistem kendali kipas cerdas menggunakan estimasi Kalman dan inferensi fuzzy.',
+    images: ['/images/portfolio/fuzzy-1.jpg', '/images/portfolio/fuzzy-2.jpg', '/images/portfolio/fuzzy-3.png'],
   },
   {
     title: 'Sistem Elektronik Robot KRAI 2024 & PID Tuner',
@@ -137,6 +146,7 @@ const PROJECTS = [
     year: '2024',
     tags: ['PID', 'Line Follower', 'Embedded C'],
     desc: 'Desain elektronik robot KRAI 2024 dan pengembangan auto-tuner PID untuk line follower.',
+    images: ['/images/portfolio/line-follower-1.jpg', '/images/portfolio/line-follower-2.jpg', '/images/portfolio/line-follower-3.jpg'],
   },
   {
     title: 'Assembly Modul Monitoring Tambang',
@@ -144,6 +154,7 @@ const PROJECTS = [
     year: '2025',
     tags: ['Sensor', 'Hardware', 'Industrial'],
     desc: 'Perakitan dan kalibrasi modul sistem monitoring kondisi lingkungan tambang.',
+    images: ['/images/portfolio/tambang-1.jpg', '/images/portfolio/tambang-2.jpg', '/images/portfolio/tambang-3.jpg'],
   },
   {
     title: 'Prototyping Peniris Gorengan & PCB Lampu Otomatis',
@@ -151,7 +162,13 @@ const PROJECTS = [
     year: '2023–2024',
     tags: ['PCB', 'Automation', 'Relay'],
     desc: 'Prototipe alat peniris gorengan otomatis dan desain PCB sistem lampu berbasis sensor.',
+    images: ['/images/portfolio/peniris-1.jpg', '/images/portfolio/peniris-2.jpg'],
   },
+]
+
+const INTERNSHIP_IMAGES = [
+  '/images/portfolio/internship-1.jpg',
+  '/images/portfolio/internship-2.jpg',
 ]
 
 const EDUCATION = [
@@ -458,11 +475,12 @@ function Hero() {
               </svg>
 
               <div style={{ textAlign: 'center', position: 'relative', zIndex: 1 }}>
-                <div style={{ width: 120, height: 120, borderRadius: '50%', border: '2px solid rgba(0,212,255,0.4)', background: 'linear-gradient(135deg, #0a1228, #162144)', margin: '0 auto 16px', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 0 20px rgba(0,212,255,0.15)' }}>
-                  <svg width={56} height={56} viewBox="0 0 56 56" fill="none">
-                    <circle cx={28} cy={22} r={11} stroke="#00d4ff" strokeWidth={1.5} />
-                    <path d="M8 48c0-11 9-18 20-18s20 7 20 18" stroke="#00d4ff" strokeWidth={1.5} strokeLinecap="round" />
-                  </svg>
+                <div style={{ width: 120, height: 120, borderRadius: '50%', border: '2px solid rgba(0,212,255,0.6)', background: '#0a1228', margin: '0 auto 16px', overflow: 'hidden', boxShadow: '0 0 20px rgba(0,212,255,0.15)' }}>
+                  <img
+                    src="/images/portfolio/hero-profile.webp"
+                    alt="Isna Bagus Purnawan"
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                  />
                 </div>
                 <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--accent)', letterSpacing: '0.1em' }}>ELECTRONICS ENG.</div>
                 <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '0.85rem', color: '#e2e8f0', marginTop: 4 }}>UNY · KRAI</div>
@@ -661,30 +679,38 @@ function Education() {
 function Experience() {
   return (
     <Section id="experience" title="Internship" subtitle="Pengalaman kerja industri dalam produksi elektronika dan quality control.">
-      <div style={{ background: 'var(--card)', border: '1px solid rgba(0,212,255,0.2)', borderRadius: 12, padding: 32, position: 'relative', overflow: 'hidden' }} className="card-hover">
+      <div style={{ background: 'var(--card)', border: '1px solid rgba(0,212,255,0.2)', borderRadius: 12, padding: 32, position: 'relative', overflow: 'hidden' }} className="card-hover experience-grid">
         <div style={{ position: 'absolute', top: 0, left: 0, width: 3, height: '100%', background: 'linear-gradient(to bottom, var(--accent), #3b82f6)' }} />
 
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 12, marginBottom: 20 }}>
-          <div>
-            <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1.15rem', color: '#f1f5f9', margin: 0, marginBottom: 4 }}>Production Product &amp; QC Product Specialist</h3>
-            <div style={{ fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '0.9rem', color: 'var(--accent)' }}>Ardutech (Inkubator Teknologi)</div>
+        <div>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 12, marginBottom: 20 }}>
+            <div>
+              <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1.15rem', color: '#f1f5f9', margin: 0, marginBottom: 4 }}>Production Product &amp; QC Product Specialist</h3>
+              <div style={{ fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '0.9rem', color: 'var(--accent)' }}>Ardutech (Inkubator Teknologi)</div>
+            </div>
+            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', padding: '4px 12px', borderRadius: 3, background: 'rgba(0,212,255,0.08)', border: '1px solid rgba(0,212,255,0.2)', color: 'var(--accent)', whiteSpace: 'nowrap' }}>Juni – Desember 2022</span>
           </div>
-          <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', padding: '4px 12px', borderRadius: 3, background: 'rgba(0,212,255,0.08)', border: '1px solid rgba(0,212,255,0.2)', color: 'var(--accent)', whiteSpace: 'nowrap' }}>Juni – Desember 2022</span>
+
+          <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 10 }}>
+            {[
+              'Mengelola lini produksi dan perakitan komponen elektronika, modul mikrokontroler, serta sistem Trainer Kit berbasis IoT.',
+              'Melakukan pengujian fungsional dan Quality Control (QC) ketat terhadap produk jadi guna memastikan kesesuaian dengan standar SOP perusahaan sebelum dipasarkan.',
+              'Berhasil meminimalkan tingkat cacat produksi (defect rate) melalui kalibrasi sirkuit dan deteksi dini kegagalan komponen elektronika.',
+            ].map((p, i) => (
+              <li key={i} style={{ color: 'var(--text-sub)', fontSize: '0.9rem', lineHeight: 1.7 }}>{p}</li>
+            ))}
+          </ul>
+
+          <div style={{ display: 'flex', gap: 8, marginTop: 20, flexWrap: 'wrap' }}>
+            {['Quality Control', 'Elektronika', 'IoT', 'Mikrokontroler', 'Circuit Calibration'].map(t => (
+              <span key={t} className="skill-tag">{t}</span>
+            ))}
+          </div>
         </div>
 
-        <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 10 }}>
-          {[
-            'Mengelola lini produksi dan perakitan komponen elektronika, modul mikrokontroler, serta sistem Trainer Kit berbasis IoT.',
-            'Melakukan pengujian fungsional dan Quality Control (QC) ketat terhadap produk jadi guna memastikan kesesuaian dengan standar SOP perusahaan sebelum dipasarkan.',
-            'Berhasil meminimalkan tingkat cacat produksi (defect rate) melalui kalibrasi sirkuit dan deteksi dini kegagalan komponen elektronika.',
-          ].map((p, i) => (
-            <li key={i} style={{ color: 'var(--text-sub)', fontSize: '0.9rem', lineHeight: 1.7 }}>{p}</li>
-          ))}
-        </ul>
-
-        <div style={{ display: 'flex', gap: 8, marginTop: 20, flexWrap: 'wrap' }}>
-          {['Quality Control', 'Elektronika', 'IoT', 'Mikrokontroler', 'Circuit Calibration'].map(t => (
-            <span key={t} className="skill-tag">{t}</span>
+        <div className="internship-gallery">
+          {INTERNSHIP_IMAGES.map((src, i) => (
+            <img key={src} src={src} alt={`Dokumentasi internship ${i + 1}`} />
           ))}
         </div>
       </div>
@@ -696,6 +722,7 @@ function Experience() {
 
 function Projects() {
   const [filter, setFilter] = useState('All')
+  const [lightboxImage, setLightboxImage] = useState<{ src: string; alt: string } | null>(null)
   const filters = ['All', '2026', '2025', '2024', '2023–2024']
   const filtered = filter === 'All' ? PROJECTS : PROJECTS.filter(p => p.year === filter)
 
@@ -732,6 +759,33 @@ function Projects() {
             className="card-hover"
             style={{ background: 'var(--card)', border: '1px solid rgba(30,58,95,0.6)', borderRadius: 10, padding: 24, display: 'flex', flexDirection: 'column', gap: 12 }}
           >
+            {p.images.length > 0 && (
+              <div className="project-gallery">
+                <button
+                  type="button"
+                  className="project-image-button"
+                  onClick={() => setLightboxImage({ src: p.images[0], alt: p.title })}
+                  aria-label={`Buka gambar ${p.title}`}
+                >
+                  <img src={p.images[0]} alt={p.title} />
+                </button>
+                {p.images.length > 1 && (
+                  <div className="project-thumbnails">
+                    {p.images.slice(1).map((src, imageIndex) => (
+                      <button
+                        key={src}
+                        type="button"
+                        className="project-thumbnail"
+                        onClick={() => setLightboxImage({ src, alt: `${p.title}, dokumentasi ${imageIndex + 2}` })}
+                        aria-label={`Buka dokumentasi ${imageIndex + 2} untuk ${p.title}`}
+                      >
+                        <img src={src} alt="" />
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 8 }}>
               <div style={{ width: 36, height: 36, borderRadius: 8, background: 'rgba(0,212,255,0.08)', border: '1px solid rgba(0,212,255,0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                 <svg width={16} height={16} viewBox="0 0 16 16" fill="none" stroke="var(--accent)" strokeWidth={1.5}>
@@ -757,6 +811,12 @@ function Projects() {
           </div>
         ))}
       </div>
+      {lightboxImage && (
+        <div className="lightbox" role="dialog" aria-modal="true" aria-label={lightboxImage.alt} onClick={() => setLightboxImage(null)}>
+          <button type="button" className="lightbox-close" onClick={() => setLightboxImage(null)} aria-label="Tutup gambar">×</button>
+          <img src={lightboxImage.src} alt={lightboxImage.alt} onClick={e => e.stopPropagation()} />
+        </div>
+      )}
     </Section>
   )
 }
@@ -903,6 +963,8 @@ const responsiveCSS = `
   .hero-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
   .hero-avatar { display: none !important; }
   .about-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
+  .experience-grid { grid-template-columns: 1fr !important; }
+  .internship-gallery { grid-template-columns: repeat(2, 1fr) !important; }
   .skills-grid { grid-template-columns: 1fr !important; }
   .hidden-mobile { display: none !important; }
   .show-mobile { display: block !important; }

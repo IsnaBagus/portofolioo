@@ -100,6 +100,121 @@ body {
   box-shadow: 0 8px 30px rgba(0, 212, 255, 0.1);
 }
 
+/* Portfolio galleries */
+.experience-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.72fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.internship-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.internship-gallery img,
+.project-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.internship-gallery img {
+  min-height: 150px;
+  max-height: 250px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 212, 255, 0.18);
+}
+
+.project-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: -24px -24px 4px;
+}
+
+.project-image-button,
+.project-thumbnail {
+  display: block;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: var(--bg);
+  cursor: zoom-in;
+}
+
+.project-image-button {
+  height: 170px;
+  width: 100%;
+}
+
+.project-image-button img {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.project-image-button:hover img {
+  transform: scale(1.04);
+  opacity: 0.86;
+}
+
+.project-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0 8px;
+}
+
+.project-thumbnail {
+  height: 54px;
+  border: 1px solid rgba(30, 58, 95, 0.8);
+  border-radius: 4px;
+}
+
+.project-thumbnail:hover {
+  border-color: var(--accent);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: rgba(2, 5, 15, 0.9);
+  backdrop-filter: blur(8px);
+  cursor: zoom-out;
+}
+
+.lightbox img {
+  display: block;
+  max-width: min(100%, 1100px);
+  max-height: 90vh;
+  object-fit: contain;
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.55);
+  cursor: default;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 24px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: rgba(4, 9, 26, 0.8);
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
 /* Animated underline on nav */
 .nav-link {
   position: relative;
