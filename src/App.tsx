@@ -466,7 +466,7 @@ function Hero() {
 
           {/* Avatar / circuit card */}
           <div style={{ display: 'flex', justifyContent: 'center' }} className="hero-avatar">
-            <div style={{ width: 320, height: 320, borderRadius: 16, border: '1px solid rgba(0,212,255,0.2)', background: 'linear-gradient(135deg, #0a1228 0%, #0f1a36 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden', boxShadow: '0 0 60px rgba(0,212,255,0.08), 0 20px 60px rgba(0,0,0,0.4)' }}>
+            <div style={{ width: 380, height: 380, borderRadius: 16, border: '1px solid rgba(0,212,255,0.2)', background: 'linear-gradient(135deg, #0a1228 0%, #0f1a36 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden', boxShadow: '0 0 60px rgba(0,212,255,0.08), 0 20px 60px rgba(0,0,0,0.4)' }}>
               {/* Circuit decoration */}
               <svg width="100%" height="100%" style={{ position: 'absolute', inset: 0, opacity: 0.12 }} viewBox="0 0 280 280">
                 <rect x={20} y={20} width={240} height={240} rx={8} fill="none" stroke="#00d4ff" strokeWidth={0.5} />
@@ -481,7 +481,7 @@ function Hero() {
               </svg>
 
               <div style={{ textAlign: 'center', position: 'relative', zIndex: 1 }}>
-                <div style={{ width: 180, height: 180, borderRadius: '50%', border: '2px solid rgba(0,212,255,0.6)', background: '#0a1228', margin: '0 auto 16px', overflow: 'hidden', boxShadow: '0 0 20px rgba(0,212,255,0.15)' }}>
+                <div style={{ width: 280, height: 260, borderRadius: 12, border: '2px solid rgba(0,212,255,0.6)', background: '#0a1228', margin: '0 auto 16px', overflow: 'hidden', boxShadow: '0 0 20px rgba(0,212,255,0.15)' }}>
                   <img
                     src="/images/portfolio/hero-profile.webp"
                     alt="Isna Bagus Purnawan"
