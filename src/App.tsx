@@ -936,7 +936,7 @@ function Organizations() {
                 <img
                   src={org.logo}
                   alt={`${org.org} logo`}
-                  style={{ width: 80, height: 80, objectFit: 'contain', borderRadius: 10, background: 'rgba(255,255,255,0.08)', padding: 8, flexShrink: 0 }}
+                  style={{ width: 120, height: 120, objectFit: 'contain', borderRadius: 12, background: 'rgba(255,255,255,0.08)', padding: 10, flexShrink: 0 }}
                 />
               )}
               <div style={{ flex: 1, minWidth: 0 }}>
