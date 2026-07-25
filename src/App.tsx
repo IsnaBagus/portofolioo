@@ -931,28 +931,29 @@ function Organizations() {
           >
             <div style={{ position: 'absolute', top: 0, left: 0, width: 3, height: '100%', background: i === 0 ? 'linear-gradient(to bottom, var(--accent), #3b82f6)' : `rgba(${i === 1 ? '16,185,129' : i === 2 ? '139,92,246' : '251,191,36'},0.6)` }} />
 
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 10, marginBottom: 16 }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-                {org.logo && (
-                  <img
-                    src={org.logo}
-                    alt={`${org.org} logo`}
-                    style={{ width: 48, height: 48, objectFit: 'contain', borderRadius: 8, background: 'rgba(255,255,255,0.08)', padding: 4, flexShrink: 0 }}
-                  />
-                )}
-                <div>
-                  <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1rem', color: '#f1f5f9', margin: 0, marginBottom: 4 }}>{org.org}</h3>
-                  <div style={{ fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '0.85rem', color: 'var(--accent)' }}>{org.role}</div>
+            <div style={{ display: 'flex', gap: 24, alignItems: 'flex-start' }}>
+              {org.logo && (
+                <img
+                  src={org.logo}
+                  alt={`${org.org} logo`}
+                  style={{ width: 80, height: 80, objectFit: 'contain', borderRadius: 10, background: 'rgba(255,255,255,0.08)', padding: 8, flexShrink: 0 }}
+                />
+              )}
+              <div style={{ flex: 1, minWidth: 0 }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 8, marginBottom: 12 }}>
+                  <div>
+                    <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1rem', color: '#f1f5f9', margin: 0, marginBottom: 4 }}>{org.org}</h3>
+                    <div style={{ fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '0.85rem', color: 'var(--accent)' }}>{org.role}</div>
+                  </div>
+                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', padding: '4px 12px', borderRadius: 3, background: 'rgba(0,212,255,0.06)', border: '1px solid rgba(0,212,255,0.15)', color: 'var(--text-sub)', whiteSpace: 'nowrap' }}>{org.period}</span>
                 </div>
+                <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 7 }}>
+                  {org.points.map((pt, j) => (
+                    <li key={j} style={{ color: 'var(--text-sub)', fontSize: '0.875rem', lineHeight: 1.7 }}>{pt}</li>
+                  ))}
+                </ul>
               </div>
-              <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', padding: '4px 12px', borderRadius: 3, background: 'rgba(0,212,255,0.06)', border: '1px solid rgba(0,212,255,0.15)', color: 'var(--text-sub)', whiteSpace: 'nowrap' }}>{org.period}</span>
             </div>
-
-            <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 7 }}>
-              {org.points.map((pt, j) => (
-                <li key={j} style={{ color: 'var(--text-sub)', fontSize: '0.875rem', lineHeight: 1.7 }}>{pt}</li>
-              ))}
-            </ul>
           </div>
         ))}
       </div>
