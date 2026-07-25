@@ -495,9 +495,9 @@ function Hero() {
                     style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
                   />
                 </div>
+                <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1rem', color: '#f1f5f9', marginBottom: 6, letterSpacing: '-0.01em' }}>Isna Bagus Purnawan</div>
                 <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--accent)', letterSpacing: '0.1em' }}>ELECTRONICS ENG.</div>
                 <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '0.85rem', color: '#e2e8f0', marginTop: 4 }}>UNY · KRAI</div>
-                <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1rem', color: '#f1f5f9', marginTop: 8, letterSpacing: '-0.01em' }}>Isna Bagus Purnawan</div>
               </div>
             </div>
           </div>
